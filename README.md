@@ -39,8 +39,8 @@ Each principle links to the public engineering write-ups I measure my own work a
 
 ## Stack
 
-**AI:** LLM agents, RAG, MCP, Vertex AI, Langfuse, Qdrant, LangGraph, Agno, CrewAI
-**Backend and infrastructure:** Python, FastAPI, PostgreSQL, Redis, Docker, Terraform, GCP
-**Front end:** TypeScript, React, Next.js, Turborepo
+- **AI:** LLM agents, RAG, MCP, Vertex AI, Langfuse, Qdrant, LangGraph, Agno, CrewAI
+- **Backend and infrastructure:** Python, FastAPI, PostgreSQL, Redis, Docker, Terraform, GCP
+- **Front end:** TypeScript, React, Next.js, Turborepo
 
 I am also finishing a Software Engineering degree at UFG.
